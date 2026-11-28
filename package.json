@@ -1,0 +1,32 @@
+{
+  "name": "tokencalcai",
+  "version": "0.2.0",
+  "description": "Zero-dependency CLI & CI cost gate for live AI API pricing, 5h/weekly quota burn planning, subscription vs API math, and Claude/ChatGPT/Gemini/Cursor latency status from tokencalcai.com.",
+  "type": "module",
+  "bin": {
+    "tokencalcai": "bin/cli.mjs",
+    "tokencalc": "bin/cli.mjs"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "tokens",
+    "pricing",
+    "claude",
+    "openai",
+    "cursor",
+    "finops",
+    "ci",
+    "github-actions",
+    "quota"
+  ],
+  "homepage": "https://tokencalcai.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vishvaisadev123/tokencalcai-cli.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
